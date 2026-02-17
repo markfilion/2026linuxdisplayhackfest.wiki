@@ -3,3 +3,11 @@ Please add topics of interest for the 2026 Hackfest.
 [2025 Hackfest Topics](https://github.com/hwentland/2025linuxdisplayhackfest/wiki/Topics-&-Talks)
 
 -----
+
+### DP aux
+
+introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw update interfering with link training) (louis,sean) (current goal: PoC before hackfest)
+
+### Backlight
+
+introduce backlight property (louis,sean)
