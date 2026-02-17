@@ -1,6 +1,6 @@
 Welcome to the 2026linuxdisplayhackfest wiki!
 
-* URL: https://indico.freedesktop.org/event/13/
+* URL: http://displaynext2026.x.org/
 
 * [List of Participants](https://github.com/markfilion/2026linuxdisplayhackfest/wiki/List-of-Participants): Confirm your attendance here.
 
