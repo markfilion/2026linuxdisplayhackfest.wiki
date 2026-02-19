@@ -5,3 +5,4 @@ Name                | Affiliation        | Topics of interest       | Arrival Da
 Mark Filion      | Collabora                | N/A                      | May 24            | June 1st               | N/A
 Louis Chauvet    | Bootlin                  | Backlight, link training, VKMS | May 24            | May 31               | N/A
 Luca Ceresoli    | Bootlin                  | DRM bridge hotplug             | May 26            | May 30               | N/A
+Pekka Paalanen   | Collabora                | Visual stimuli management      | remote
