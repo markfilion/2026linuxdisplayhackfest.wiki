@@ -1,8 +1,10 @@
 Please add yourself to the list, indicate whether you’ll be attending in-person or remotely, and if you have any dietary restrictions.
 
-Name                | Affiliation        | Topics of interest       | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
---------------------|--------------------|--------------------------|-------------------------------|---------------------------------|------------------
-Mark Filion      | Collabora                | N/A                      | May 24            | June 1st               | N/A
-Louis Chauvet    | Bootlin                  | Backlight, link training, VKMS | May 24            | May 31               | N/A
-Luca Ceresoli    | Bootlin                  | DRM bridge hotplug             | May 26            | May 30               | N/A
-Pekka Paalanen   | Collabora                | Visual stimuli management      | remote
+Name                | Affiliation  | Topics of interest             | Arrival Date/Time (or remote) | Departure Date/Time (or remote) | Vegetarian/Vegan ?
+--------------------|--------------|--------------------------------|-------------------------------|---------------------------------|------------------
+Mark Filion      | Collabora       | N/A                            | May 24            | June 1st               | N/A
+Louis Chauvet    | Bootlin         | Backlight, link training, VKMS | May 24            | May 31               | N/A
+Luca Ceresoli    | Bootlin         | DRM bridge hotplug             | May 26            | May 30               | N/A
+Pekka Paalanen   | Collabora       | Visual stimuli management      | remote
+Uma Shankar      | Intel           | Color Management, HDR, VRR     | remote
+
