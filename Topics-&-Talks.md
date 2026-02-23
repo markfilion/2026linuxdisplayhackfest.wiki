@@ -11,3 +11,8 @@ introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw u
 ### Backlight
 
 introduce backlight property (louis,sean)
+
+### KMS Colorop
+
+- CSC colorop
+- End-to-End video HW composition using pre-blend colorops & 3DLUT
