@@ -16,3 +16,9 @@ introduce backlight property (louis,sean)
 
 - CSC colorop
 - End-to-End video HW composition using pre-blend colorops & 3DLUT
+
+### DRM bridge hotplug
+
+Luca Ceresoli
+- Status update, open issues
+- Ideas for the missing steps, discussion
