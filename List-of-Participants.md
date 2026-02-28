@@ -11,3 +11,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Harry Wentland | AMD         | HDR, MPO, VRR, etc.            | May 28                        | tbd                              | No               |
 | Simon Ser      | SNCF Réseau | ???                            | May 29                        | May 31                           | No            |
 | Melissa Wen    | Igalia      | HDR/Color Management, MPO, VRR | TBD                           | TBD                              | No            |
+| Victoria Brekenfeld | System76 | HDR/Color Management, VRR, etc | May 28                      | Jun 1                            | No
