@@ -13,3 +13,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Melissa Wen    | Igalia      | HDR/Color Management, MPO, VRR | TBD                           | TBD                              | No            |
 | Victoria Brekenfeld | System76 | HDR/Color Management, VRR, etc | May 28                      | Jun 1                            | No
 | Naveen Kumar   | Intel       | Color Management, HDR, VRR, Async| remote                      | remote                           | N/A              |
+| Xaver Hugl | TechPaladin | HDR, color management, HDR, all the things | TBD | TBD | N/A
