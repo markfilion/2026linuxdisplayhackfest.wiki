@@ -15,3 +15,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Naveen Kumar   | Intel       | Color Management, HDR, VRR, Async| remote                      | remote                           | N/A              |
 | Xaver Hugl | TechPaladin | HDR, color management, HDR, all the things | TBD | TBD | N/A
 | Karthik B S    | Intel       | VRR, Async, MPO                | remote                        | remote                           | N/A              |
+| Leo Li         | AMD         | VRR, MPO, drm_vblank, etc.     | May 28                        | tbd                              | N/A              |
