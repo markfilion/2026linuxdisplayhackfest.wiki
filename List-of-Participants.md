@@ -16,3 +16,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Xaver Hugl | TechPaladin | HDR, color management, HDR, all the things | TBD | TBD | N/A
 | Karthik B S    | Intel       | VRR, Async, MPO                | remote                        | remote                           | N/A              |
 | Leo Li         | AMD         | VRR, MPO, drm_vblank, etc.     | May 28                        | tbd                              | N/A              |
+| David Turner   | Raspberry Pi| DRM/KMS, offload/scanout, color| Remote (I think)              | Remote (I think)                 | N/A              |
