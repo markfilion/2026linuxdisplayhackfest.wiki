@@ -10,7 +10,9 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Uma Shankar    | Intel       | Color Management, HDR, VRR     | remote                        | remote                           | N/A              |
 | Harry Wentland | AMD         | HDR, MPO, VRR, etc.            | May 28                        | tbd                              | No               |
 | Simon Ser      | SNCF Réseau | ???                            | May 29                        | May 31                           | No            |
-| Melissa Wen    | Igalia      | HDR/Color Management, MPO, VRR | TBD                           | TBD                              | No            |
+| Melissa Wen    | Igalia      | HDR/Color Management, MPO, VRR | May 28                        | Jun 1                            | No            |
+| John Harrison  | Igalia      | HDR/Color Management           | remote                        | remote                           | N/A            |
+| Rodrigo Siqueira | Igalia      | HDR/Color Management         | remote                        | remote                           | N/A            |
 | Victoria Brekenfeld | System76 | HDR/Color Management, VRR, etc | May 28                      | Jun 1                            | No
 | Naveen Kumar   | Intel       | Color Management, HDR, VRR, Async| remote                      | remote                           | N/A              |
 | Xaver Hugl | TechPaladin | HDR, color management, HDR, all the things | TBD | TBD | N/A
