@@ -21,3 +21,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | David Turner   | Raspberry Pi| DRM/KMS, offload/scanout, color| Remote (I think)              | Remote (I think)                 | N/A              |
 | Chaitanya Borah    | Intel       | Color Management, HDR, Async, MPO | remote                 | remote                           | N/A              |
 | Swati Sharma    | Intel       | Color Management, HDR, MPO | remote                 | remote                           | N/A              |
+| Devarsh Thakkar | Texas Instruments | tinyDRM, Display Virtualization | May 24                        | June 1st                         | N/A 
