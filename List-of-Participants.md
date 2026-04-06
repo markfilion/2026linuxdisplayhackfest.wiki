@@ -23,3 +23,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Swati Sharma    | Intel       | Color Management, HDR, MPO | remote                 | remote                           | N/A              |
 | Devarsh Thakkar | Texas Instruments | tinyDRM, Display Virtualization | May 24                        | June 1st                         | N/A 
 | Alex Goins | NVIDIA | Color Management, HDR, MPO, etc. | TBD                        | TBD                         | N/A 
+| Naseer Ahmed | NVIDIA | Auto Safety, Color Management, HDR, MPO| TBD                        | TBD                         | N/A 
