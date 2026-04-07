@@ -25,3 +25,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Alex Goins | NVIDIA | Color Management, HDR, MPO, etc. | TBD                        | TBD                         | N/A 
 | Naseer Ahmed | NVIDIA | Auto Safety, Color Management, HDR, MPO, VRR, etc.| TBD                        | TBD                         | N/A 
 | Martin Stransky | Red Hat | Firefox/Wayland/HDR/gfx etc.| May 26                     | May 30                         | N/A 
+| Jan Horak | Red Hat | Firefox/Flatpak| May 26                     | May 30                         | N/A 
