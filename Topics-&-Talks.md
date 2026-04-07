@@ -22,3 +22,9 @@ introduce backlight property (louis,sean)
 Luca Ceresoli
 - Status update, open issues
 - Ideas for the missing steps, discussion
+
+### 2D Acceleration
+
+Paul Kocialkowski
+
+Discuss a design proposal for (generic) 2D acceleration support in DRM and userspace.
