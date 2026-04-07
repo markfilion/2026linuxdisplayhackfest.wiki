@@ -28,3 +28,13 @@ Luca Ceresoli
 Paul Kocialkowski
 
 Discuss a design proposal for (generic) 2D acceleration support in DRM and userspace.
+
+### Atomic commit, KMS API
+
+Michel Dänzer
+
+- Follow-up on atomic commit deadline from the 2025 hackfest. I wrote
+patches for the kernel and mutter.
+
+- Does the KMS API need changes to allow compositors to keep 1000+ Hz
+displays fed with fresh frames?
