@@ -28,3 +28,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Jan Horak | Red Hat | Firefox/Flatpak| May 26                     | May 30                         | N/A 
 | Paul Kocialkowski | sys-base | 2D acceleration, color management, HDR | May 22 | June 31 | N/A
 | Michel Dänzer | Red Hat | Atomic commit, KMS API | remote | remote | N/A
+| Derek Foreman | Collabora | VRR, HDR, etc | remote | remote | N/A
