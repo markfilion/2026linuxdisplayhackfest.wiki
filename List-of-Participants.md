@@ -29,3 +29,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Paul Kocialkowski | sys-base | 2D acceleration, color management, HDR | May 22 | June 31 | N/A
 | Michel Dänzer | Red Hat | Atomic commit, KMS API | remote | remote | N/A
 | Derek Foreman | Collabora | VRR, HDR, etc | remote | remote | N/A
+| Beleswar Prasad Padhi | Texas Instruments | Display Virtualization, no-hpd, Screen share (Writeback) | May 25 | May 30 | No
