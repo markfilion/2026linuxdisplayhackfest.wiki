@@ -32,3 +32,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Derek Foreman | Collabora | VRR, HDR, etc | remote | remote | N/A
 | Beleswar Prasad Padhi | Texas Instruments | Display Virtualization, no-hpd, Screen share (Writeback) | May 25 | May 30 | No
 | Daniel Stone | Collabora | Wayland, KMS, uAPI | May 25 | May 31 | No
+| Leandro Ribeiro | Collabora | Color management, KMS, Wayland | remote | remote | N/A
