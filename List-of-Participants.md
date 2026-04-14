@@ -20,6 +20,7 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Leo Li         | AMD         | VRR, MPO, drm_vblank, etc.     | May 28                        | tbd                              | N/A              |
 | David Turner   | Raspberry Pi| DRM/KMS, offload/scanout, color| Remote (I think)              | Remote (I think)                 | N/A              |
 | Chaitanya Borah    | Intel       | Color Management, HDR, Async, MPO | remote                 | remote                           | N/A              |
+| Mitul Golani    | Intel   | VRR                            | remote                        | remote                         | N/A              |
 | Swati Sharma    | Intel       | Color Management, HDR, MPO | remote                 | remote                           | N/A              |
 | Devarsh Thakkar | Texas Instruments | tinyDRM, Display Virtualization | May 24                        | June 1st                         | N/A 
 | Alex Goins | NVIDIA | Color Management, HDR, MPO, etc. | TBD                        | TBD                         | N/A 
