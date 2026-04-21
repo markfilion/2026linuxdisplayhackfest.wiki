@@ -13,14 +13,14 @@ introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw u
 introduce backlight property (louis,sean)
 
 ### KMS Colorop
-
+Harry Wentland
 - CSC colorop
 - End-to-End video HW composition using pre-blend colorops & 3DLUT
 - range and precision (severe compression/expansion of values in colorops)
 - debugability - visualizing programmed colorops
 
 ### End-to-End HW Composition
-
+Harry Wentland
 - HW Composition in Browsers (Firefox & Chromium) requires fractional-scaling-v2
 
 ### DRM bridge hotplug
