@@ -19,6 +19,10 @@ introduce backlight property (louis,sean)
 - range and precision (severe compression/expansion of values in colorops)
 - debugability - visualizing programmed colorops
 
+### End-to-End HW Composition
+
+- HW Composition in Browsers (Firefox & Chromium) requires fractional-scaling-v2
+
 ### DRM bridge hotplug
 
 Luca Ceresoli
