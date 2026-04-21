@@ -16,6 +16,8 @@ introduce backlight property (louis,sean)
 
 - CSC colorop
 - End-to-End video HW composition using pre-blend colorops & 3DLUT
+- range and precision (severe compression/expansion of values in colorops)
+- debugability - visualizing programmed colorops
 
 ### DRM bridge hotplug
 
