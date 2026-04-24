@@ -25,6 +25,7 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Devarsh Thakkar | Texas Instruments | tinyDRM, Display Virtualization | May 24                        | June 1st                         | N/A 
 | Alex Goins | NVIDIA | Color Management, HDR, MPO, etc. | TBD                        | TBD                         | N/A 
 | Naseer Ahmed | NVIDIA | Auto Safety, Color Management, HDR, MPO, VRR, etc.| TBD                        | TBD                         | N/A 
+| Vidith Madhu | NVIDIA | Native DisplayID | May 27                        | Jun 1                         | N/A 
 | Martin Stransky | Red Hat | Firefox/Wayland/HDR/gfx etc.| May 26                     | May 30                         | N/A 
 | Jan Horak | Red Hat | Firefox/Flatpak| May 26                     | May 30                         | N/A 
 | Paul Kocialkowski | sys-base | 2D acceleration, color management, HDR | May 22 | June 31 | N/A
