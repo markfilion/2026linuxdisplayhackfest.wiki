@@ -10,7 +10,7 @@ introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw u
 
 ### Backlight
 
-introduce backlight property (louis,sean)
+introduce backlight property (louis,sean,mario)
 
 ### KMS Colorop
 Harry Wentland
