@@ -35,3 +35,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Daniel Stone | Collabora | Wayland, KMS, uAPI | May 25 | May 31 | No
 | Leandro Ribeiro | Collabora | Color management, KMS, Wayland | remote | remote | N/A
 | Robert Mader | Collabora | Wayland, HDR, Gstreamer/Multimedia | May 24 | June 1st | Vegetarian
+| Dmitry Baryshkov | Qualcomm | HDR, Link Training, Color Management, Bridges hotplug | May 24 | May 31st | Allergic to most of Seafood & Fish
