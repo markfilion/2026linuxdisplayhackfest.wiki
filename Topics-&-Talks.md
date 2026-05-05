@@ -44,3 +44,9 @@ patches for the kernel and mutter.
 
 - Does the KMS API need changes to allow compositors to keep 1000+ Hz
 displays fed with fresh frames?
+
+### Explicit selection of color depth and format
+
+Alex Goins
+
+- Discuss need for explicit client selection of BPC and RGB/YUV.
