@@ -16,8 +16,8 @@ introduce backlight property (louis, sean, mario)
 
 Kory Maincent
 
-Introduce Link training properties.
-Discuss about the needs of such properties and the implementation.
+- Introduce Link training properties.
+- Discuss about the needs of such properties and the implementation.
 
 ### KMS Colorop
 Harry Wentland
