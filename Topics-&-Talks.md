@@ -62,3 +62,9 @@ Leo Li
 Alex Goins
 
 - Discuss need for explicit client selection of BPC and RGB/YUV.
+
+### wayland color-management SMPTE ST 2094-50 tone mapping
+
+Sebastian Wick
+
+- Discuss the possibility of including ST 2094-50 tone mapping metadata in the wayland protocol for transparent HDR offloading without visual differences
