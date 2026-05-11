@@ -14,7 +14,7 @@ introduce backlight property (louis, sean, mario)
 
 ### Surface DP link training capabilities and information 
 
-Kory Maincent
+Köry Maincent
 
 - Introduce Link training properties.
 - Discuss about the needs of such properties and the implementation.
