@@ -10,7 +10,13 @@ introduce dp-aux transactions to serialize traffic on the aux channels (ie: fw u
 
 ### Backlight
 
-introduce backlight property (louis,sean,mario)
+introduce backlight property (louis, sean, mario)
+
+### Surface DP link training capabilities and information 
+
+Kory Maincent
+Introduce Link training properties.
+Discuss about the needs of such properties and the implementation.
 
 ### KMS Colorop
 Harry Wentland
