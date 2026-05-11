@@ -52,6 +52,11 @@ patches for the kernel and mutter.
 - Does the KMS API need changes to allow compositors to keep 1000+ Hz
 displays fed with fresh frames?
 
+Leo Li
+
+- Follow-up on VRR api to allow compositors to limit min/max Hz
+- Deferred DRM vblank on/off handling
+
 ### Explicit selection of color depth and format
 
 Alex Goins
