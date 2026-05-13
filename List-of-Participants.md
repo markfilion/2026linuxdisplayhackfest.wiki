@@ -38,3 +38,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Dmitry Baryshkov | Qualcomm | HDR, Link Training, Color Management, Bridges hotplug | May 24 | May 31st | Allergic to most of Seafood & Fish
 | Mario Limonciello | AMD | Brightness, Power | May 28 | June 1 | N/A
 | Sebastian Wick | Red Hat | HDR/Color Management/Brightness | May 28 | June 1 | N/A
+| Ankit Nautiyal    | Intel       | VRR, KMS uAPI | remote                 | remote                           | N/A              |
