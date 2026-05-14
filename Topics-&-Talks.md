@@ -68,3 +68,11 @@ Alex Goins
 Sebastian Wick
 
 - Discuss the possibility of including ST 2094-50 tone mapping metadata in the wayland protocol for transparent HDR offloading without visual differences
+
+### Native DisplayID
+
+Vidith Madhu
+
+- Discuss motivation for Native DisplayID support in core DRM (certification, consumer display support)
+- Address testing/validation concerns
+- High-level proposal for changes to support Native DisplayID
