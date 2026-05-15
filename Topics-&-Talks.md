@@ -76,3 +76,11 @@ Vidith Madhu
 - Discuss motivation for Native DisplayID support in core DRM (certification, consumer display support)
 - Address testing/validation concerns
 - High-level proposal for changes to support Native DisplayID
+
+### Color Pipeline Bypass
+
+Alex Goins
+
+- Bypassing the NVIDIA color pipeline comes with significant constraints: only 1 plane, no hardware cursor, no FP16 inputs (or output must also be FP16), so the color pipeline API's default "Bypass" pipeline is not suitable for truly bypassing the NVIDIA color pipeline.
+- The NVIDIA color pipeline involves precision bottlenecks which may necessitate truly bypassing it in some situations.
+- How to expose "true bypass mode" ?
