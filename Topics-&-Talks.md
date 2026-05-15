@@ -84,3 +84,12 @@ Alex Goins
 - Bypassing the NVIDIA color pipeline comes with significant constraints: only 1 plane, no hardware cursor, no FP16 inputs (or output must also be FP16), so the color pipeline API's default "Bypass" pipeline is not suitable for truly bypassing the NVIDIA color pipeline.
 - The NVIDIA color pipeline involves precision bottlenecks which may necessitate truly bypassing it in some situations.
 - How to expose "true bypass mode" ?
+
+
+### Regional CRCs
+
+Naseer Ahmed
+
+- Proposal to add an interface to configure Regional CRCs to support Telltales
+- Telltales are safety critical icons on automotive dashboards - CRCs can be used to monitor their integrity
+- Modern automotive UIs are complex and we would like the client to configure these telltale regions
