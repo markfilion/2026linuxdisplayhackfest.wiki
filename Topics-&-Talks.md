@@ -93,3 +93,13 @@ Naseer Ahmed
 - Proposal to add an interface to configure Regional CRCs to support Telltales
 - Telltales are safety critical icons on automotive dashboards - CRCs can be used to monitor their integrity
 - Modern automotive UIs are complex and we would like the client to configure these telltale regions
+
+
+### Per plane scaling capabilities
+
+Naseer Ahmed
+
+- Several display controllers now have overlays of mixed capabilities - some support scaling and some don't
+- While the test commit can be used iteratively to check if a scaling fit is possible, it would be good to expose scaler capabilities as a per plane property so that the compositors can plan their plane composition better
+
+
