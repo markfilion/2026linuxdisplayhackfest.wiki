@@ -102,4 +102,11 @@ Naseer Ahmed
 - Several display controllers now have overlays of mixed capabilities - some support scaling and some don't
 - While the test commit can be used iteratively to check if a scaling fit is possible, it would be good to expose scaler capabilities as a per plane property so that the compositors can plan their plane composition better
 
+### FreeSync HDR
 
+Xaver Hugl
+
+Many gaming-oriented displays support the FreeSync HDR mode, which has advantages over the normal BT2020+PQ HDR mode. This needs
+- drivers to do the correct signaling
+- a KMS API to enable this mode
+- code to get the relevant data from the AMD VSDB / ideally documentation from AMD
