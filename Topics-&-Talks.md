@@ -63,6 +63,10 @@ Alex Goins
 
 - Discuss need for explicit client selection of BPC and RGB/YUV.
 
+Timur Kristóf
+
+- In addition to selecting an explicit BPC and RGB/YUV, we also need a way for the compositor to query what is currently used. Currently the user experience can be quite misleading, for example the user can enable 10-bit color and has no way to know if that's actually used or not.
+
 ### wayland color-management SMPTE ST 2094-50 tone mapping
 
 Sebastian Wick
