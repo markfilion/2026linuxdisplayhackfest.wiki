@@ -114,3 +114,19 @@ Many gaming-oriented displays support the FreeSync HDR mode, which has advantage
 - drivers to do the correct signaling
 - a KMS API to enable this mode
 - code to get the relevant data from the AMD VSDB / ideally documentation from AMD
+
+### Slowness due to broken dirty tracking
+
+Timur Kristóf
+
+- Dirty state tracking is broken in many DRM drivers, amdgpu among them. Re-uploading state is incredibly slow and can take 8~16 ms, especially when the plane configuration changes.
+- Test-only commits are meant to be lightweight, but in practice they can be slow too.
+- Can we do something about this? Is there a possibility to develop a solution that can be shared across different DRM drivers or does each driver need to fix it individually?
+
+### Bandwidth allocation on DP MST hubs
+
+Timur Kristóf
+
+- DP MST hubs may have a different bandwidth limit than the DP connector they are connected to. That limit may be lower than the sum of the bandwidth needed by all connected displays (or even one connected display), ie. the hub may not be able to drive all displays at their best modes.
+- Currently, neither amdgpu nor compositors can handle this gracefully. For example if you plug in two 4K 144Hz monitors into an MST hub, it's a disaster.
+- Are there any DRM drivers that can handle this correctly? If yes, can we share a solution?
