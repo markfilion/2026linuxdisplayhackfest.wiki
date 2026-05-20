@@ -41,3 +41,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Ankit Nautiyal    | Intel       | VRR, KMS API, MPO | remote                 | remote                           | N/A              |
 | Timur Kristóf | Valve (contractor) | Fixing issues | May 28 | Jun 1 | N/A |
 | Aradhya Bhatia | Hobbyist | DRM/KMS, Display Virtualisation | May 27 | Jun 1 | Pollo-Pescatarian |
+| Arun R Murthy  | Intel  | DRM/KMS, Async, LinkTraining, DP MST, TBT, Color Pipeline  | Remote  |  NA  |  NA  |
