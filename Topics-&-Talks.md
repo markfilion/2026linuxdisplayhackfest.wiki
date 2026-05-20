@@ -130,3 +130,11 @@ Timur Kristóf
 - DP MST hubs may have a different bandwidth limit than the DP connector they are connected to. That limit may be lower than the sum of the bandwidth needed by all connected displays (or even one connected display), ie. the hub may not be able to drive all displays at their best modes.
 - Currently, neither amdgpu nor compositors can handle this gracefully. For example if you plug in two 4K 144Hz monitors into an MST hub, it's a disaster.
 - Are there any DRM drivers that can handle this correctly? If yes, can we share a solution?
+
+### Tiled Displays
+
+Alex Goins
+
+- Tiled displays are currently treated as independent drm_connectors
+- Per-connector TILE property gives read-only information about tiled displays, but no enforcement
+- Tiles with mismatched configs may prevent display from working, i.e. one tile disabled, or tiles with different BPC
