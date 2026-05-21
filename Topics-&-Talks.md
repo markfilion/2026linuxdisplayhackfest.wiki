@@ -59,6 +59,8 @@ Leo Li
 
 ### Explicit selection of color depth and format
 
+***Note:** you would already be able to switch between RGB and YUV, right now, in mainline, if Intel and AMD reviewed the remaining unreviewed patches in [the "color format" series](https://lore.kernel.org/dri-devel/20260423-color-format-v14-0-449a419ccbd4@collabora.com/). This doesn't need a new approach figured out, it's on-list, and if you duplicate this work for no reason then Nicolas will get very sad.*
+
 Alex Goins
 
 - Discuss need for explicit client selection of BPC and RGB/YUV.
