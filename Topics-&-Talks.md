@@ -59,8 +59,6 @@ Leo Li
 
 ### Explicit selection of color depth and format
 
-***Note:** you would already be able to switch between RGB and YUV, right now, in mainline, if Intel and AMD reviewed the remaining unreviewed patches in [the "color format" series](https://lore.kernel.org/dri-devel/20260423-color-format-v14-0-449a419ccbd4@collabora.com/). This doesn't need a new approach figured out, it's on-list, and if you duplicate this work for no reason then Nicolas will get very sad.*
-
 Alex Goins
 
 - Discuss need for explicit client selection of BPC and RGB/YUV.
@@ -68,6 +66,12 @@ Alex Goins
 Timur Kristóf
 
 - In addition to selecting an explicit BPC and RGB/YUV, we also need a way for the compositor to query what is currently used. Currently the user experience can be quite misleading, for example the user can enable 10-bit color and has no way to know if that's actually used or not.
+
+
+Nicolas Frattaroli
+
+- You would already be able to switch between RGB and YUV, right now, in mainline, if Intel and AMD reviewed the remaining unreviewed patches in [the "color format" series](https://lore.kernel.org/dri-devel/20260423-color-format-v14-0-449a419ccbd4@collabora.com/). This doesn't need a new approach figured out, it's on-list, and if you duplicate this work for no reason then Nicolas will get very sad.
+- Prior art for finding the actual output bpc, rejected due to perceived lack of use-case: [link bpc](https://lore.kernel.org/all/20260330-link-bpc-v6-0-ff124af93e48@collabora.com/T/).
 
 ### wayland color-management SMPTE ST 2094-50 tone mapping
 
