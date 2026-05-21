@@ -57,6 +57,10 @@ Leo Li
 - Follow-up on VRR api to allow compositors to limit min/max Hz
 - Deferred DRM vblank on/off handling
 
+Nicolas Frattaroli
+
+- Has a VRR api and implementation (including KUnit tests and HDMI QMS) with limit min/max Hz in a local branch, almost ready to send out
+
 ### Explicit selection of color depth and format
 
 Alex Goins
