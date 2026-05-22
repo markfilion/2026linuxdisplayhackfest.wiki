@@ -60,6 +60,10 @@ Leo Li
 Nicolas Frattaroli
 
 - Has a VRR api and implementation (including KUnit tests and HDMI QMS) with limit min/max Hz in a local branch, almost ready to send out
+- link bpc series spawned some discussion around the need for a KMS atomic feedback API
+  - link bpc would've been an immutable property that's updated after modeset complete; needed because hw needs to figure out its constraints during modeset
+  - KDE would like to know the output bit depths supported by a list of modes to present this in a GUI to the user
+  - atomic test commits don't work for that
 
 ### Explicit selection of color depth and format
 
@@ -74,7 +78,7 @@ Timur Kristóf
 
 Nicolas Frattaroli
 
-- You would already be able to switch between RGB and YUV, right now, in mainline, if Intel and AMD reviewed the remaining unreviewed patches in [the "color format" series](https://lore.kernel.org/dri-devel/20260423-color-format-v14-0-449a419ccbd4@collabora.com/). This doesn't need a new approach figured out, it's on-list, and if you duplicate this work for no reason then Nicolas will get very sad.
+- [The "color format" series](https://lore.kernel.org/dri-devel/20260423-color-format-v14-0-449a419ccbd4@collabora.com/) implements RGB-YUV switching. This doesn't need a new approach figured out, just the Intel/AMD implementations need reviews.
 - Prior art for finding the actual output bpc, rejected due to perceived lack of use-case: [link bpc](https://lore.kernel.org/all/20260330-link-bpc-v6-0-ff124af93e48@collabora.com/T/).
 
 ### wayland color-management SMPTE ST 2094-50 tone mapping
