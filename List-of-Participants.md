@@ -42,3 +42,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Timur Kristóf | Valve (contractor) | Fixing issues | May 28 | Jun 1 | N/A |
 | Aradhya Bhatia | Hobbyist | DRM/KMS, Display Virtualisation | May 27 | Jun 1 | Pollo-Pescatarian |
 | Arun R Murthy  | Intel  | DRM/KMS, Async, LinkTraining, DP MST, TBT, Color Pipeline  | Remote  |  NA  |  NA  |
+| Nicolas Frattaroli | Collabora | VRR, KMS API wrt. Color Format + link-bpc | Remote | Remote | N/A |
