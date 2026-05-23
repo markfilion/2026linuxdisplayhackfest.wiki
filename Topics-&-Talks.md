@@ -26,6 +26,13 @@ Harry Wentland
 - range and precision (severe compression/expansion of values in colorops)
 - debugability - visualizing programmed colorops
 
+Uma Shankar
+
+- Pipe/post-blend color management
+- Introduction of histogram as a colorop in color pipeline
+- Usage of post blend 3d LUT
+- Segmented/PWL LUTS
+
 ### End-to-End HW Composition
 Harry Wentland
 - HW Composition in Browsers (Firefox & Chromium) requires fractional-scaling-v2
@@ -64,6 +71,26 @@ Nicolas Frattaroli
   - link bpc would've been an immutable property that's updated after modeset complete; needed because hw needs to figure out its constraints during modeset
   - KDE would like to know the output bit depths supported by a list of modes to present this in a GUI to the user
   - atomic test commits don't work for that
+
+Mitul
+
+- Content match refresh rate to address fractional CVT timings
+
+Uma Shankar
+
+- KMS error reporting to userspace
+- Status of current implementation in driver and userspace
+- Converge on error codes from kernel
+- Finalize next steps and plan for fallback and act on reported errors
+
+Chaitanya
+
+- Smooth Sync - Feature to smoothen edges across tear boundary in Async Flip
+
+Ankit
+
+- API for userspace to know of crtc/planes combined internally in driver
+- Can help on making and choosing optimum crtc for certain workloads
 
 ### Explicit selection of color depth and format
 
@@ -152,3 +179,10 @@ Alex Goins
 - Tiled displays are currently treated as independent drm_connectors
 - Per-connector TILE property gives read-only information about tiled displays, but no enforcement
 - Tiles with mismatched configs may prevent display from working, i.e. one tile disabled, or tiles with different BPC
+
+### Media Playback Judder
+
+Uma Shankar
+
+- Issue of inconsistent frame times for video frames (Ex: 24fps video on 60Hz sink)
+- Implementation and handling of the issue in compositor
