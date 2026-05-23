@@ -182,7 +182,7 @@ Alex Goins
 
 ### Media Playback Judder
 
-Uma Shankar
+Uma Shankar/Naveen
 
 - Issue of inconsistent frame times for video frames (Ex: 24fps video on 60Hz sink)
 - Implementation and handling of the issue in compositor
