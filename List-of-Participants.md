@@ -44,3 +44,4 @@ Please add yourself to the list, indicate whether you’ll be attending in-perso
 | Arun R Murthy  | Intel  | DRM/KMS, Async, LinkTraining, DP MST, TBT, Color Pipeline  | Remote  |  NA  |  NA  |
 | Nicolas Frattaroli | Collabora | VRR, KMS API wrt. Color Format + link-bpc | Remote | Remote | N/A |
 | Jonas Ådahl | Red Hat |  | Remote (May 29) | Remote (May 29) | N/A |
+| Neil Armstrong  | Linaro | MSM/Bridge/Panel  | May 29 | May 29 | N/A |
